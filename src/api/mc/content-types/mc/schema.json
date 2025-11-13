@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "mcs",
+  "info": {
+    "singularName": "mc",
+    "pluralName": "mcs",
+    "displayName": "Mc"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "download": {
+      "type": "string"
+    }
+  }
+}
